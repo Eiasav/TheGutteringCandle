@@ -12,8 +12,8 @@ enum class EItemCategory : uint8
 {
 	Weapons,     // Оружие
 	Keys,        // Ключи
-	Documents,   // Документы
-	Miscellaneous // Разное
+	Memos,   // Документы
+	Maps // Карты
 };
 
 USTRUCT(BlueprintType)
@@ -61,7 +61,7 @@ struct FInventoryItem : public FTableRowBase
 		: ItemID(FString()),
 		  ItemName(FString()),
 		  ItemDescription(FString()),
-		  Category(EItemCategory::Miscellaneous),
+		  Category(EItemCategory::Maps),
 		  Quantity(1),
 		  bCanUse(false)
 	{
